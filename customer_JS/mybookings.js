@@ -5,7 +5,6 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    console.log("My Bookings JavaScript Loaded Successfully!");
 
     // HTML Elements
     const tableBody = document.querySelector(
@@ -544,6 +543,5 @@ document.addEventListener("DOMContentLoaded", function () {
     // INITIAL DISPLAY
     displayBookings();
 
-    console.log("My Bookings CRUD Operations Ready!");
 
 });

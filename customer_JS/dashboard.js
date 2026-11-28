@@ -2,7 +2,6 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    console.log("Dashboard JavaScript Loaded!");
 
     const stats = document.querySelectorAll(
         ".stats-grid .stat-info h2"
