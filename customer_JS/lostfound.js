@@ -2,7 +2,6 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    console.log("Lost and Found JavaScript Loaded!");
 
     const forms = document.querySelectorAll("form.stack-form");
 

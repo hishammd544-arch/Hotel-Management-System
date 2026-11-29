@@ -2,7 +2,6 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    console.log("Room Booking JavaScript Loaded!");
 
     const form = document.querySelector(".form-grid");
 
@@ -50,7 +49,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
         event.preventDefault();
 
-        console.log("Booking Form Submitted!");
 
         const room = category.value;
         const inDate = checkIn.value;
@@ -146,7 +144,6 @@ document.addEventListener("DOMContentLoaded", function () {
         checkIn.min = todayDate();
         checkOut.min = todayDate();
 
-        console.log("Booking Saved:", newBooking);
 
     });
 

@@ -5,7 +5,6 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    console.log("Feedback & Complaints JavaScript Loaded!");
 
     // STORAGE KEY
     const STORAGE_KEY = "hotelFeedbackComplaints";
@@ -263,7 +262,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
             displayRecords();
 
-            console.log("Feedback saved successfully!");
 
         }
 
@@ -336,7 +334,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
             displayRecords();
 
-            console.log("Complaint saved successfully!");
 
         }
 
@@ -356,6 +353,5 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }
 
-    console.log("Feedback & Complaints System Ready!");
 
 });
